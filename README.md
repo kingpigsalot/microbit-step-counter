@@ -1,13 +1,8 @@
-# micro:bit Step Counter
+# Jingle Bells for micro:bit
 
-A MakeCode JavaScript project that counts shakes as steps.
+A simple MakeCode project that plays the opening of "Jingle Bells" when the micro:bit starts.
 
-## Controls
-
-- **Shake:** Add one step while tracking is active.
-- **Button A:** Pause or resume step tracking.
-- **Button B:** Display the current step count, then play Jingle Bells.
-- **Buttons A + B:** Reset the step count.
+Connect headphones or a speaker to the micro:bit, then reset or power it on to hear the tune.
 
 ## Use in MakeCode
 
@@ -17,7 +12,4 @@ A MakeCode JavaScript project that counts shakes as steps.
 4. Build and download the `.hex` file.
 5. Drag the `.hex` file onto your micro:bit drive.
 
-## Files
-
-- `main.ts` contains the JavaScript/TypeScript code.
-- `pxt.json` defines the MakeCode project and dependencies.
+`main.ts` contains the melody and `pxt.json` defines the MakeCode project.

@@ -1,5 +1,5 @@
 {
-    "name": "microbit-step-counter",
+    "name": "jingle-bells-microbit",
     "dependencies": {
         "core": "*",
         "radio": "*"
